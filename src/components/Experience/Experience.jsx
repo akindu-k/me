@@ -6,13 +6,22 @@ import { useReveal } from '../../motion'
 
 const professional = [
     {
+        role: "Co-Founder",
+        org: "Komn Labs",
+        type: null,
+        period: "Dec 2026 – Present",
+        duration: "1 mo",
+        location: null,
+        desc: "Co-founded an engineering company in Sri Lanka that designs, builds and supports AI agents, software, robots, circuit boards and prototypes."
+    },
+    {
         role: "Associate Software Engineer",
         org: "Jaseci Labs",
         type: "Part-time",
-        period: "Jul 2026 – Present",
-        duration: "3 mos",
+        period: "Jul 2026 – Dec 2026",
+        duration: "6 mos",
         location: null,
-        desc: "Continuing on the jac-scale team, building the systems that deploy and scale Jac applications in the open-source Jaseci ecosystem."
+        desc: "Continued on the jac-scale team, building the systems that deploy and scale Jac applications in the open-source Jaseci ecosystem."
     },
     {
         role: "AI Intern",
@@ -249,7 +258,7 @@ const Experience = () => {
 
             {activeTab === 'professional' && (
                 <>
-                <div className="container compare-wrap">
+                <div className="container container--wide compare-wrap">
                     <div className="compare" role="table" aria-label="Professional experience" style={{ '--cols': professional.length }}>
                         <div className="compare-row compare-row--head" role="row">
                             {professional.map((item, i) => (
