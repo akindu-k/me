@@ -74,7 +74,7 @@ const Hero = () => {
             <div className="hero-text parallax" ref={textRef}>
                 <h1 className="headline headline--xl hero-title reveal">Hi, I'm <span className="hero-name">Akindu Kalhan</span></h1>
                 <h2 className="subhead hero-subhead reveal" style={{ '--reveal-delay': '0.1s' }}>
-                    <span>Associate Software Engineer at Jaseci Labs</span>
+                    <span>Co-Founder at Komn Labs</span>
                     <span className="hero-subhead-secondary">Electrical Engineering Undergraduate at University of Moratuwa</span>
                 </h2>
                 <p className="hero-passion reveal" style={{ '--reveal-delay': '0.2s' }}>Passionate about <TypewriterAnimation phrases={typingPhrases} /></p>

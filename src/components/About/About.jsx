@@ -33,7 +33,7 @@ const About = () => {
                 <div className="about-tile about-intro card reveal">
                     <img src={profile_img} alt='Profile' className="about-icon"/>
                     <p className="about-lead">I build intelligent systems that bridge hardware and software.</p>
-                    <p className="about-body">Associate Software Engineer at <strong>Jaseci Labs</strong>. Electrical Engineering undergraduate at the <strong>University of Moratuwa</strong>. I work across <strong>AI, computer vision, robotics and embedded systems</strong>, and lead teams through clubs and volunteering along the way.</p>
+                    <p className="about-body">Co-Founder at <strong>Komn Labs</strong>. Electrical Engineering undergraduate at the <strong>University of Moratuwa</strong>. I work across <strong>AI, computer vision, robotics and embedded systems</strong>, and lead teams through clubs and volunteering along the way.</p>
                 </div>
 
                 {achievements.map((item, i) => (
