@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import './Experience.css'
-import { FiBriefcase, FiBookOpen, FiUsers, FiPlus } from 'react-icons/fi'
+import { FiBriefcase, FiBookOpen, FiUsers, FiPlus, FiArrowUpRight } from 'react-icons/fi'
 import Scroller from '../Scroller/Scroller'
 import { useReveal } from '../../motion'
 
@@ -8,7 +8,8 @@ const professional = [
     {
         role: "Co-Founder",
         org: "Komn Labs",
-        type: null,
+        url: "https://komnlabs.com/",
+        type: "Full-time",
         period: "Dec 2026 – Present",
         duration: "1 mo",
         location: null,
@@ -58,6 +59,14 @@ const PRO_FIELDS = [
     ['Duration', 'duration'],
     ['Location', 'location'],
 ]
+
+const OrgName = ({ item }) => (
+    <p className="pro-org">
+        {item.url
+            ? <a className="pro-org-link" href={item.url} target="_blank" rel="noopener noreferrer">{item.org}<FiArrowUpRight aria-hidden="true" /></a>
+            : item.org}
+    </p>
+)
 
 const education = [
     {
@@ -265,7 +274,7 @@ const Experience = () => {
                                 <div className="compare-cell compare-head reveal" role="columnheader" key={i} style={{ '--reveal-delay': `${0.08 * i}s` }}>
                                     <span className="compare-icon"><FiBriefcase /></span>
                                     <h3 className="pro-role">{item.role}</h3>
-                                    <p className="pro-org">{item.org}</p>
+                                    <OrgName item={item} />
                                     <p className="pro-desc">{item.desc}</p>
                                 </div>
                             ))}
@@ -290,7 +299,7 @@ const Experience = () => {
                             <article className="pro-card card" key={`${item.role}-${item.org}`}>
                                 <span className="compare-icon"><FiBriefcase /></span>
                                 <h3 className="pro-role">{item.role}</h3>
-                                <p className="pro-org">{item.org}</p>
+                                <OrgName item={item} />
                                 <p className="pro-desc">{item.desc}</p>
                                 <dl className="pro-facts">
                                     {PRO_FIELDS.map(([label, key]) => (

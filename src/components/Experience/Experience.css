@@ -103,6 +103,15 @@
     font-weight: 500;
 }
 
+.pro-org-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    color: var(--link);
+}
+
+.pro-org-link:hover { text-decoration: underline; }
+
 .pro-desc {
     margin-top: 14px;
     font-size: 14px;
